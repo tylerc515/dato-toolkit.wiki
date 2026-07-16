@@ -8,7 +8,7 @@ using the standard BSI NDE status update email structure.
 - From the dashboard: click **Generate Update Email**
 - After generating a tracksheet: click **Generate Update Email**
   on the success card
-- From the navigation bar at the top of the app
+- From the left sidebar: click **Update email**
 
 ## Linking a Tracker Project
 

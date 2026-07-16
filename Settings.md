@@ -1,32 +1,32 @@
-﻿# Settings
+# Settings
 
-Access settings from the dashboard quick actions or the gear icon
-in the header bar.
-
-## General
-
-**Default output folder** - Where generated files are saved.
-Defaults to your Desktop.
-
-**Default filename pattern** - Template for auto-generated filenames.
-Tokens: `{customer}`, `{location}`, `{equipment}`, `{year}`.
-
-**Default PDF export** - Whether to export a PDF alongside Excel by default.
-
-**Remember window size and position** - Restores window position on next launch.
+Access Settings from the **Settings** item at the bottom of the left
+sidebar, below the Tools list.
 
 ## Appearance
 
-**Theme** - Dark, Light, or System.
+**Theme** - Shows Dark and Light as options, but the selector is
+currently disabled. Only the dark theme ships in this release. Light
+theme support is planned for a future update, and the selector is left
+visible (though unselectable) so the option is discoverable ahead of
+that release.
 
-**Font size** - Small, Medium, or Large.
+## Keyboard Shortcuts
 
-## Updates
+A quick reference table of shortcuts that work from anywhere in the app,
+not just the Settings page:
 
-**Check for updates on launch** - Recommended to leave enabled.
+| Shortcut | Action |
+| --- | --- |
+| Ctrl+N | Start a new tracker |
+| Ctrl+D | Go to the dashboard |
+| Ctrl+H | View export history |
+| Ctrl+B | Open batch generation |
+| Ctrl+, | Open settings |
+| Ctrl+T | Open Data Converter |
+| Ctrl+&rarr; / Ctrl+Enter | Continue to the next step / Generate |
+| Ctrl+&larr; | Go back a step |
+| F1 | Show or hide help for the current step |
 
-**Check Now** - Manually trigger an update check.
-
-## About
-
-Shows the current version and a link to the GitHub repository.
+Click the **?** button in the top-right of the page to show or hide
+this same help content inline.
