@@ -8,6 +8,19 @@ standard CSV format.
 
 Built and maintained by [Tyler Chambers](https://github.com/tylerc515).
 
+## Latest Release: v2.5.0
+
+- The Data Converter's "Flag Review" is now **Comment Code Review**. The
+  `*`, `/`, and similar symbols are comment codes, not flags, so the
+  section, column headers, and status labels were renamed to match.
+- Data Converter tooltips that still described it as ATS-only now
+  correctly reflect ATS, TEAM, and TDS support.
+- The Recent Projects picker no longer cuts off long project titles at
+  the larger font size. Long titles shorten with an ellipsis and show
+  the full name on hover, with no sideways scrollbar.
+
+See the [full release notes](https://github.com/tylerc515/dato-toolkit/releases/tag/v2.5.0).
+
 ## Tools
 
 - **Tracksheet Generator** - Import TRACE export CSV files, arrange
