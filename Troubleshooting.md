@@ -52,15 +52,15 @@ Choose **Overwrite** to replace it and continue, or **Cancel** to go
 back and pick a different output folder first. See
 [Data Converter](Data-Converter) for details.
 
-## "Needs mapping" flag in the Data Converter
+## "Needs mapping" status in the Data Converter
 
-This means a flag code or symbol in your imported file could not be
+This means a comment code or symbol in your imported file could not be
 automatically matched to a Standard Format code. Use the searchable
 Standard Symbol picker on that row: type to filter the list, or click
 to browse it, and pick the matching code. If the code should pass
 through unchanged, check **Leave as-is** instead. The Convert button
-stays disabled until every flagged row is resolved. See
-[Data Converter](Data-Converter) for the full flag review workflow.
+stays disabled until every row needing review is resolved. See
+[Data Converter](Data-Converter) for the full comment code review workflow.
 
 ## Data Converter output file open in another program
 

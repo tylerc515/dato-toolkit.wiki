@@ -12,14 +12,14 @@ Keyboard shortcut: Ctrl+T opens this page.
 
 Drop one or more ATS `.xlsx` files onto the import area, or click to
 browse. You can import several files at once. The converter reads all
-inspection data, metadata, and flag codes automatically from each file.
+inspection data, metadata, and comment codes automatically from each file.
 
-### Flag review
+### Comment code review
 
-Each ATS file carries its own flag legend (the codes used to mark
+Each ATS file carries its own comment code legend (the codes used to mark
 things like scaffold interference or restricted access). If a code
-can't be automatically matched to a Standard Format symbol, a **Flag
-Review** section appears above the Output panel listing every code
+can't be automatically matched to a Standard Format symbol, a **Comment
+Code Review** section appears above the Output panel listing every code
 that needs attention:
 
 - **Auto-mapped** - matched with high confidence, no action needed
@@ -34,7 +34,7 @@ browse the full list. Once you confirm a mapping, the app remembers it
 for the rest of your session, so you won't be asked to re-map the same
 code twice.
 
-The **Convert All** button stays disabled until every flag needing
+The **Convert All** button stays disabled until every comment code needing
 review has been confirmed.
 
 ### Overwrite confirmation
@@ -87,7 +87,7 @@ have readings. Toggling it after import does not require
 re-importing; the Elevations stat and the conversion output update
 immediately.
 
-### Flag review
+### Comment code review
 
 Works the same as ATS, except TEAM files already carry Standard Format
 symbols directly (there's no code to translate). A symbol is
@@ -135,17 +135,17 @@ By default only elevations with actual readings are written; check the
 box to also include elevation positions that weren't measured this
 inspection.
 
-### Flag review
+### Comment code review
 
 Same behavior as TEAM: TDS files already carry Standard Format symbols
 directly, so recognized symbols auto-map and anything else needs
-review. Flag symbols are collected across every imported file at once.
+review. Comment code symbols are collected across every imported file at once.
 
 ## Common behaviors across all three tabs
 
-**Flag review screen** - appears whenever at least one imported flag
-code or symbol isn't already resolved. If every flag is auto-mapped,
-no review screen appears and you can convert immediately.
+**Comment code review screen** - appears whenever at least one imported
+comment code or symbol isn't already resolved. If every comment code is
+auto-mapped, no review screen appears and you can convert immediately.
 
 **Overwrite confirmation** - before converting, the app checks the
 output folder for filename conflicts with every file in the current

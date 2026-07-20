@@ -41,13 +41,13 @@ dato-toolkit/
 │   ├── constants.py             # TRACE CSV column indices and shared constants
 │   ├── logging_config.py        # Rotating file logging
 │   ├── updater.py                # GitHub Releases update checker/downloader
-│   ├── converters/              # ATS, TEAM, TDS parsers + shared flag_mapper.py and standard_format_writer.py
+│   ├── converters/              # ATS, TEAM, TDS parsers + shared comment_code_mapper.py and standard_format_writer.py
 │   │   ├── ats_parser.py         # ATS xlsx inspection file parser
 │   │   ├── team_parser.py        # TEAM xlsx inspection file parser
 │   │   ├── tds_detector.py       # Detects TDS "New" (5.3+) vs "Old" (pre-5.3) format
 │   │   ├── tds_new_parser.py     # TDS New-format CSV parser
 │   │   ├── tds_old_parser.py     # TDS Old-format CSV parser
-│   │   ├── flag_mapper.py        # ATS flag code -> Standard Format code mapping
+│   │   ├── comment_code_mapper.py  # ATS comment code -> Standard Format code mapping
 │   │   └── standard_format_writer.py  # Writes parse results as Standard Format CSV for TRACE import
 │   ├── design/
 │   │   ├── tokens.py             # Single source of truth: colors, spacing, radius, typography
@@ -55,7 +55,7 @@ dato-toolkit/
 │   ├── widgets/
 │   │   ├── sidebar.py             # Left nav (replaced the old header nav)
 │   │   ├── components.py          # PrimaryButton, Card, StatCard, FixedGridTable, etc.
-│   │   ├── flag_review_widget.py  # Confirms ATS -> Standard Format code mappings before export
+│   │   ├── comment_code_review_widget.py  # Confirms ATS -> Standard Format code mappings before export
 │   │   ├── footer.py              # Persistent footer bar shown on every page
 │   │   ├── item_editor.py         # Reusable list editor (scope items, punchlist items)
 │   │   ├── tracker_preview.py     # Live Excel-style preview mirroring builder.py
