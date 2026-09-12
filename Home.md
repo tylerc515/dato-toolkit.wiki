@@ -8,18 +8,22 @@ standard CSV format.
 
 Built and maintained by [Tyler Chambers](https://github.com/tylerc515).
 
-## Latest Release: v2.5.0
+## Latest Release: v2.6.0
 
-- The Data Converter's "Flag Review" is now **Comment Code Review**. The
-  `*`, `/`, and similar symbols are comment codes, not flags, so the
-  section, column headers, and status labels were renamed to match.
-- Data Converter tooltips that still described it as ATS-only now
-  correctly reflect ATS, TEAM, and TDS support.
-- The Recent Projects picker no longer cuts off long project titles at
-  the larger font size. Long titles shorten with an ellipsis and show
-  the full name on hover, with no sideways scrollbar.
+- Every dialog now has a visible border and rounded corners. Confirmation
+  and error messages use the in-app dialog style instead of the plain
+  Windows message box.
+- Long tooltips wrap to a readable width instead of running off the edge
+  of the window.
+- Cards no longer draw a stray border around every label inside them
+  (drop zones while dragging, success cards, the update banner).
+- Icon-only buttons (help, remove, edit, history actions) rendered blank
+  and now show their icons.
+- Dashboard recent lists and Step 3 scroll at small window heights
+  instead of clipping text and buttons.
+- The footer bar has a link to the BSI website.
 
-See the [full release notes](https://github.com/tylerc515/dato-toolkit/releases/tag/v2.5.0).
+See the [full release notes](https://github.com/tylerc515/dato-toolkit/releases/tag/v2.6.0).
 
 ## Tools
 
