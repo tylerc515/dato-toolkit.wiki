@@ -13,7 +13,6 @@ https://github.com/tylerc515/dato-toolkit
 - python-docx - Word document generation
 - PyInstaller - portable .exe packaging
 - requests - GitHub Releases API
-- pandas - CSV parsing
 - reportlab / pillow - PDF export support
 
 ## Project Structure
