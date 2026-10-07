@@ -8,22 +8,19 @@ standard CSV format.
 
 Built and maintained by [Tyler Chambers](https://github.com/tylerc515).
 
-## Latest Release: v2.6.0
+## Latest Release: v2.6.1
 
-- Every dialog now has a visible border and rounded corners. Confirmation
-  and error messages use the in-app dialog style instead of the plain
-  Windows message box.
-- Long tooltips wrap to a readable width instead of running off the edge
-  of the window.
-- Cards no longer draw a stray border around every label inside them
-  (drop zones while dragging, success cards, the update banner).
-- Icon-only buttons (help, remove, edit, history actions) rendered blank
-  and now show their icons.
-- Dashboard recent lists and Step 3 scroll at small window heights
-  instead of clipping text and buttons.
-- The footer bar has a link to the BSI website.
+- TRACE export CSVs that were never re-saved in Excel failed to import
+  with "Expected 7 fields in line 5, saw 8". Files straight out of TRACE
+  have rows of different widths; the parser now pads every row to the
+  widest one and imports them the same as Excel-saved files. Batch
+  generation is fixed by the same change.
+- Metadata values with leading whitespace (such as a date exported as
+  " October 2026") are trimmed before use.
+- The tracksheet parser no longer depends on pandas, so the exe is
+  about 14 MB smaller.
 
-See the [full release notes](https://github.com/tylerc515/dato-toolkit/releases/tag/v2.6.0).
+See the [full release notes](https://github.com/tylerc515/dato-toolkit/releases/tag/v2.6.1).
 
 ## Tools
 
